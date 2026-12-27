@@ -1,0 +1,29 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.25692850",
+  "concept_doi": "10.5281/zenodo.24395740",
+  "base_archive_sha256": "acc7580bbead8456f869036aa2ccd89afe06e345c91f3498c51130dfddfd8bf9",
+  "position_convention": "Zero-based offsets in the previous marked column. End excluded.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 12,
+      "unit": "f12-r-c06",
+      "start": 16,
+      "end": 17,
+      "before": "着",
+      "after": "著",
+      "decision": "採用",
+      "reason": "「固」與「而」間字頂部有二豎及短橫相交的草頭，下方長撇斜穿橫筆，底下是日，從者讀「著」。",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000469%2FRB00000469_00012_0.ptif/full/2000,/0/default.jpg",
+      "source_image_sha256": "712fd4cbdb372424fed8c619c3ad6ffbcd7f162e5fdcc775e453c49f16d56751",
+      "bbox_xyxy": [
+        1276,
+        315,
+        1338,
+        1176
+      ]
+    }
+  ]
+}

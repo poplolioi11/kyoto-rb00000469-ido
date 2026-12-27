@@ -1,0 +1,31 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24395906",
+  "concept_doi": "10.5281/zenodo.24395740",
+  "base_archive_sha256": "09652354267b2243712af6ebd905e0d9edeaedc4c840c845b961b8566d4a17f7",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 28,
+      "unit": "f28-l-c03",
+      "start": 17,
+      "end": 18,
+      "before": "夫",
+      "after": "",
+      "decision": "採用",
+      "reason": "「動輒」與「自然之」間只有「失」一字，兩欄邊界可辨，刪去衍字「夫」。",
+      "source_image_sha256": "080188454b79d179b702a9968ff93532eaa2cbe1212030c49ce155a5e276a6be",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000469%2FRB00000469_00028_0.ptif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        557,
+        151,
+        835,
+        1333
+      ]
+    }
+  ]
+}
